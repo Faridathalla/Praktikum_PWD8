@@ -1,0 +1,26 @@
+body { font-family: Arial; padding: 20px; background: #f0f0f0; }
+
+table {
+    width: 100%; border-collapse: collapse; background: white;
+}
+
+th, td { padding: 10px; border: 1px solid #ccc; }
+
+th { background: #0275d8; color: white; }
+
+.btn {
+    padding: 10px;
+    background: #28a745;
+    color: white;
+    text-decoration: none;
+}
+
+form input { width: 300px; padding: 10px; margin: 5px 0; }
+
+button {
+    padding: 10px;
+    background: #0275d8;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
